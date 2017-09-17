@@ -21,14 +21,14 @@ Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version
 
 ## Beginning
 1. Install [the dependencies](Dependencies)
-  - To their default locations if you're on Windows.
-  - Using your package manager if you're on Linux or macOS
+    - To their default locations if you're on Windows.
+    - Using your package manager if you're on Linux or macOS
 2. Download and extract the [Source code](https://github.com/openvcash/vcash/releases/latest)
-  - `(zip)` for Windows
-  - `(tar.gz)` for Linux & macOS
+    - `(zip)` for Windows
+    - `(tar.gz)` for Linux & macOS
 3. Run the build commands for your operating system...
-  - [Windows](#Windows)
-  - [Linux & macOS](#Linux-&-macOS)
+    - [Windows](#Windows)
+    - [Linux & macOS](#Linux-&-macOS)
 
 ### Windows
 After following the steps under [Beginning](#beginning), run the following from your command prompt...  
