@@ -1,8 +1,8 @@
 # Table of contents
-- [Preamble](#Intro)
-- [Beginning](#Beginning)
-- [Build Flags](#Build-flags)
-- [Build Errors](#Build-Errors)
+- [Preamble](#preamble--warning)
+- [Beginning](#beginning)
+- [Build Flags](#build-flags)
+- [Build Errors](#build-errors)
 
 ## Preamble & Warning
 **Warning: do not use this if you want a production-safe Vcash.**  

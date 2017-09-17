@@ -1,8 +1,8 @@
 # Table of Contents
-- [Mining Pools](#Pools)
-- [AMD GPU's](#AMD)
-- [Nvidia GPU's](#Nvidia)
-- [FPGA's](#FPGA)
+- [Mining Pools](#pools)
+- [AMD GPU's](#amd)
+- [Nvidia GPU's](#nvidia)
+- [FPGA's](#fpga)
 
 # Pools
 A mining pool is a collection of miners who pool their efforts in order to get better rewards, as apposed to mining alone.  
