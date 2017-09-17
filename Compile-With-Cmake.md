@@ -12,7 +12,7 @@ There are currently two ways to build the source code: [CMake](https://cmake.org
 
 **Warning: pre-existing wallet data built with v6 of Berkeley DB is not backwards compatible with version v5.**
 
-If you build with v5 and have old wallet data that was built with v6, you will need to delete your [Vcash data folder](Issues.md), and recreate your wallet.  
+If you build with v5 and have old wallet data that was built with v6, you will need to delete your [Vcash data folder](Issues), and recreate your wallet.  
 You can import your private keys or recover from your wallet seed, but if you do not have these then you will not be able to recover the wallet.
 
 If you are sure you want to build with Berkeley DB v5, then use the build flag `WITH_INCOMPATIBLE_BDB=ON`, which sets the minimum Berkeley DB version to `5.0.0`, in your `cmake` command.
@@ -20,7 +20,7 @@ If you are sure you want to build with Berkeley DB v5, then use the build flag `
 Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)  
 
 ## Beginning
-1. Install [the dependencies](Dependencies.md)
+1. Install [the dependencies](Dependencies)
   - To their default locations if you're on Windows.
   - Using your package manager if you're on Linux or macOS
 2. Download and extract the [Source code](https://github.com/openvcash/vcash/releases/latest)
@@ -31,7 +31,7 @@ Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version
   - [Linux & macOS](#Linux-&-macOS)
 
 ### Windows
-After following the steps under [Beginning](#Beginning), run the following from your command prompt...  
+After following the steps under [Beginning](#beginning), run the following from your command prompt...  
 ```
 cd C:\path\to\vcash
 cmake -G "Visual Studio 15 2017 Win64" -T v141,host=x64 CMakeLists.txt
@@ -42,7 +42,7 @@ To compile faster, use the `/m:1` flag with `msbuild` command, where `1` is your
 Once done compiling, you should have a `vcash.exe` you can run.
 
 ### Linux & macOS
-After following the steps under [Beginning](#Beginning), run the following commands from your terminal...  
+After following the steps under [Beginning](#beginning), run the following commands from your terminal...  
 ```
 cd /path/to/vcash
 cmake CMakeLists.txt
