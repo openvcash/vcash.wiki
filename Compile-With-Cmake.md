@@ -27,8 +27,8 @@ Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version
     - `(zip)` for Windows
     - `(tar.gz)` for Linux & macOS
 3. Run the build commands for your operating system...
-    - [Windows](#Windows)
-    - [Linux & macOS](#Linux-&-macOS)
+    - [Windows](#windows)
+    - [Linux & macOS](#linux--macos)
 
 ### Windows
 After following the steps under [Beginning](#beginning), run the following from your command prompt...  
