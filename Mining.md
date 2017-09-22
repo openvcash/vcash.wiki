@@ -1,24 +1,19 @@
-# Table of Contents
-- [Mining Pools](#pools)
-- [AMD GPU's](#amd)
-- [Nvidia GPU's](#nvidia)
-- [FPGA's](#fpga)
-
 # Pools
-A mining pool is a collection of miners who pool their efforts in order to get better rewards, as apposed to mining alone.  
-Mining alone is akin to a gamble, while mining on a pool will give you a more stable flow of Vcash.
+A mining pool is a collection of miners who pool their efforts in order to get more consistent rewards, as apposed to mining alone.  
 
-Below are a list of mining pools, and the fee they take. Please add any more you know of!  
+**List of public pools**
 
-|Name|Fee
+|Name |Fee
 |:---:|:---:
 |[![Website](https://img.shields.io/website-up-down-green-red/http/shields.io.svg?label=Vcash%20Pool)](https://pool.vchain.info)|1%
 
-## AMD
-TODO
+If any pools are missing, please add them, or contact a dev who can!
 
-## Nvidia
-TODO
-
-## FPGA
-TODO
+## Mining Software
+|Miner|Hardware|Notes
+|:---:|:---:|:---:
+|[Cpuminer-multi](https://github.com/tpruvot/cpuminer-multi)|CPU|CPU mining isn't considered viable any more
+|[Ccminer](https://github.com/alexis78/ccminer)|Nvidia|N/A
+|[Cgminer](https://github.com/ckolivas/cgminer/tree/v3.7.2)|AMD|AMD was removed after version `3.7.2`
+|[Reaper](https://github.com/p2k/reaper)|AMD, Nvidia, and CPU|N/A
+|[FPGA-Blakecoin-Miner](https://github.com/kramble/FPGA-Blakecoin-Miner)|FPGA|N/A
