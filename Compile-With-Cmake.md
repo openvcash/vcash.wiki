@@ -51,7 +51,7 @@ make install
 ```
 To compile faster, use the `-j$(nproc)` flag with the `make` command, which requires the [GNU coreutils.](https://www.gnu.org/software/coreutils/coreutils.html)  
 
-After `make install`, you should be able to run `vcashd` and `sh vcashrpc` from your terminal.  
+After `make install`, you should be able to run `vcashd` and `vcashrpc` from your terminal.  
 
 ### Build flags
 Use the various build flags when initiating `cmake` to trigger certain options, or to choose where to install things. A list of some of them [can be found here.](https://cmake.org/Wiki/CMake_Useful_Variables)
