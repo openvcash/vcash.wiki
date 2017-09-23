@@ -2,6 +2,7 @@
 - [Preamble](#preamble--warning)
 - [Beginning](#beginning)
 - [Build Flags](#build-flags)
+- [Crawler](#crawler)
 - [Build Errors](#build-errors)
 
 ## Preamble & Warning
@@ -66,6 +67,12 @@ A complete list of custom flags can be found in the comments of the [FindBerkele
 |`WITH_INCOMPATIBLE_BDB`|`ON`          |`OFF`        |`OFF`
 
 If you have trouble getting CMake to find [OpenSSL](https://cmake.org/cmake/help/latest/module/FindOpenSSL.html), [Boost](https://cmake.org/cmake/help/latest/module/FindBoost.html), or [Threads](https://cmake.org/cmake/help/latest/module/FindThreads.html) dependencies, try setting their various path flags.
+
+### Crawler
+By default, the daemon is built and the crawler is not, so to build the crawler, use the `BUILD_VCASH_CRAWLER=ON` flag.  
+Also, if you don't want to build the daemon, you can disable its build with the `BUILD_VCASH_DAEMON=OFF` flag.
+
+Please note that you only need the daemon if you simply wish to send/receive transactions, and the crawler is not needed for doing that.
 
 ## Build Errors
 ### Boost system not found
