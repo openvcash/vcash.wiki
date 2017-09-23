@@ -57,7 +57,7 @@ After `make install`, you should be able to run `vcashd` and `vcashrpc` from you
 Use the various build flags when initiating `cmake` to trigger certain options, or to choose where to install things. A list of some of them [can be found here.](https://cmake.org/Wiki/CMake_Useful_Variables)
 
 Please note that none of these are required for the build process.   
-A complete list of custom flags can be found in the comments of the [FindBerkeleyDB module.](https://github.com/openvcash/vcash/blob/cmake-test/cmake/Modules/FindBerkeleyDB.cmake#L5-L28)
+A complete list of custom flags can be found in the comments of the [FindBerkeleyDB module.](https://github.com/openvcash/vcash/blob/cmake-test/cmake/modules/FindBerkeleyDB.cmake#L5-L28)
 
 |Custom Flags           |Linux Example |macOS Example|Windows Example
 |:----------------------|:------------:|:-----------:|:---:
