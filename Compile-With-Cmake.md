@@ -2,7 +2,6 @@
 - [Preamble](#preamble--warning)
 - [Beginning](#beginning)
 - [Build Flags](#build-flags)
-- [Crawler](#crawler)
 - [Build Errors](#build-errors)
 
 ## Preamble & Warning
@@ -57,7 +56,10 @@ After `make install`, you should be able to run `vcashd` and `vcashrpc` from you
 ### Build flags
 Use the various build flags when initiating `cmake` to trigger certain options, or to choose where to install things. A list of some of them [can be found here.](https://cmake.org/Wiki/CMake_Useful_Variables)
 
-Please note that none of these are required for the build process.   
+By default, the daemon is built, but not the crawler or database executable.   
+If you want either (not required), then use the BUILD_VCASH_X flags below.
+
+**Please note that none of these are required for the build process.**   
 A complete list of custom flags can be found in the comments of the [FindBerkeleyDB module.](https://github.com/openvcash/vcash/blob/cmake-test/cmake/modules/FindBerkeleyDB.cmake#L5-L28)
 
 |Custom Flags           |Linux Example |macOS Example|Windows Example
@@ -65,14 +67,11 @@ A complete list of custom flags can be found in the comments of the [FindBerkele
 |`BERKELEYDB_ROOT`      |`/usr/include`|`/usr/local` |`"C:/Program Files (x86)/Oracle/Berkeley DB 12cR1 6.1.36"`
 |`BERKELEYDB_LIBNAME`   |`libdb.so`    |`libdb.dylib`|`libdb62.lib`
 |`WITH_INCOMPATIBLE_BDB`|`ON`          |`OFF`        |`OFF`
+|`BUILD_VCASH_DAEMON`   |`ON`          |`ON`         |`ON`
+|`BUILD_VCASH_CRAWLER`  |`OFF`         |`OFF`        |`OFF`
+|`BUILD_VCASH_DATABASE` |`OFF`         |`OFF`        |`OFF`
 
 If you have trouble getting CMake to find [OpenSSL](https://cmake.org/cmake/help/latest/module/FindOpenSSL.html), [Boost](https://cmake.org/cmake/help/latest/module/FindBoost.html), or [Threads](https://cmake.org/cmake/help/latest/module/FindThreads.html) dependencies, try setting their various path flags.
-
-### Crawler
-By default, the daemon is built and the crawler is not, so to build the crawler, use the `BUILD_VCASH_CRAWLER=ON` flag.  
-Also, if you don't want to build the daemon, you can disable its build with the `BUILD_VCASH_DAEMON=OFF` flag.
-
-Please note that you only need the daemon if you simply wish to send/receive transactions, and the crawler is not needed for doing that.
 
 ## Build Errors
 ### Boost system not found
