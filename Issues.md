@@ -3,7 +3,7 @@
 # Path to Vcash data files
 |OS|Path
 |:---|:---
-|Linux|`~/.Vcash/data`  
+|Linux|`~/.Vcash`  
 |macOS|`~/Library/Application Support/Vcash`  
 |Windows|`%appdata%\Vcash`
 
