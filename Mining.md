@@ -5,6 +5,7 @@
 
 # Pools
 A mining pool is a collection of miners who pool their efforts in order to get more consistent rewards, as apposed to mining alone.  
+
 If you wish to run your own pool, use [xCore's fork of NOMP.](https://github.com/xCoreDev/node-open-mining-portal/tree/vcash) Make sure to use the `vcash` branch of the repo.
 
 **List of public pools**
@@ -31,3 +32,5 @@ Old/untested mining software, listed purely for informative purposes
 |[Cpuminer-multi](https://github.com/tpruvot/cpuminer-multi)|CPU
 |[Reaper](https://github.com/p2k/reaper)|AMD, Nvidia, and CPU
 |[FPGA-Blakecoin-Miner](https://github.com/kramble/FPGA-Blakecoin-Miner)|FPGA
+
+**For mining on FPGA, there is [some discussion here](https://forum.vcash.info/d/67-mining-with-ztex-cairnsmore-cm1-fpga)**
