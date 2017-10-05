@@ -1,10 +1,10 @@
 # Table of Contents
-- [Minimum requirements](minimum-requirements)
-- [How do Rewards work?](how-do-rewards-work)
-- [What is Collateral?](what-is-collateral)
-- [How to setup your Incentive Node](how-to-setup-your-incentive-node)
-- [Observations](observations)
-- [RPC commands](rpc)
+- [Minimum requirements](#minimum-requirements)
+- [How do Rewards work?](#how-do-rewards-work)
+- [What is Collateral?](#what-is-collateral)
+- [How to setup your Incentive Node](#how-to-setup-your-incentive-node)
+- [Observations](#observations)
+- [RPC commands](#rpc)
 
 Before starting, read [the docs about incentive nodes.](https://docs.vcash.info/technologies/node-incentives/)
 
