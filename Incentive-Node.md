@@ -35,7 +35,7 @@ A quantity of 10000 XVC must be deposited to your wallet's default address in ON
 4. Send **ONE transaction** of `10000` XVC to the default address.
 
 5. Open your wallet, enter the `getincentiveinfo` rpc command, and you should see something like:
-```json
+```shell
 {
 "walletaddress":xxxxxxxxxxxxxxxxxxxxxx,
 "collateralrequired": 10000,
