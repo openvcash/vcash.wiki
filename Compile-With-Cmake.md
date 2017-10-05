@@ -12,7 +12,7 @@ There are currently two ways to build the source code: [CMake](https://cmake.org
 
 **Warning: pre-existing wallet data built with v6 of Berkeley DB is not backwards compatible with version v5.**
 
-If you build with v5 and have old wallet data that was built with v6, you will need to delete your [Vcash data folder](Issues), and recreate your wallet.  
+If you build with v5 and have old wallet data that was built with v6, you will need to delete your [Vcash data folder](Issues#path-to-vcash-data-files), and recreate your wallet.  
 You can import your private keys or recover from your wallet seed, but if you do not have these then you will not be able to recover the wallet.
 
 If you are sure you want to build with Berkeley DB v5, then use the build flag `WITH_INCOMPATIBLE_BDB=ON`, which sets the minimum Berkeley DB version to `5.0.0`, in your `cmake` command.
