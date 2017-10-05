@@ -10,9 +10,9 @@ If you wish to run your own pool, use [xCore's fork of NOMP.](https://github.com
 
 **List of public pools**
 
-|Name |Fee
+|Link |Fee
 |:---:|:---:
-|[![Vchain Pool](https://img.shields.io/website-up-down-green-red/http/shields.io.svg?label=Vcash%20Pool)](https://pool.vchain.info)|1%
+|[xCore's Pool](https://pool.vchain.info)|1%
 
 If any pools are missing, please contact a dev, either [on slack](https://slack.vcash.info/) or [the forums](https://forum.vcash.info/)!
 
