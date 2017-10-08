@@ -59,13 +59,11 @@ Use the various build flags when initiating `cmake` to trigger certain options, 
 By default, the daemon is built, but not the crawler or database executable.   
 If you want either (not required), then use the BUILD_VCASH_X flags below.
 
-**Please note that none of these are required for the build process.**   
-A complete list of custom flags can be found in the comments of the [FindBerkeleyDB module.](https://github.com/openvcash/vcash/blob/cmake-test/cmake/modules/FindBerkeleyDB.cmake#L5-L28)
+**Please note that none of these are required for the build process.**
 
 |Custom Flags           |Linux Example |macOS Example|Windows Example
 |:----------------------|:------------:|:-----------:|:---:
 |`BERKELEYDB_ROOT`      |`/usr/include`|`/usr/local` |`"C:/Program Files (x86)/Oracle/Berkeley DB 12cR1 6.1.36"`
-|`BERKELEYDB_LIBNAME`   |`libdb.so`    |`libdb.dylib`|`libdb62.lib`
 |`WITH_INCOMPATIBLE_BDB`|`ON`          |`OFF`        |`OFF`
 |`BUILD_VCASH_DAEMON`   |`ON`          |`ON`         |`ON`
 |`BUILD_VCASH_CRAWLER`  |`OFF`         |`OFF`        |`OFF`
