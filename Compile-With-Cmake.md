@@ -1,7 +1,7 @@
 # Table of contents
 - [Preamble](#preamble--warning)
-- [Beginning](#beginning)
 - [Build Flags](#build-flags)
+- [Start Here](#start-here)
 - [Build Errors](#build-errors)
 
 ## Preamble & Warning
@@ -19,7 +19,7 @@ If you are sure you want to build with Berkeley DB v5, then use the build flag `
 
 Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)  
 
-## Beginning
+## Start Here
 1. Install [the dependencies](Dependencies)
     - To their default locations if you're on Windows.
     - Using your package manager if you're on Linux or macOS
@@ -31,7 +31,7 @@ Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version
     - [Linux & macOS](#linux--macos)
 
 ### Windows
-After following the steps under [Beginning](#beginning), run the following from your command prompt...  
+After following the steps under [Start Here](#start-here), run the following from your command prompt...  
 ```
 cd C:\path\to\vcash
 cmake -G "Visual Studio 15 2017 Win64" -T v141,host=x64 CMakeLists.txt
@@ -42,7 +42,7 @@ To compile faster, use the `/m:1` flag with `msbuild` command, where `1` is your
 Once done compiling, you should have a `vcash.exe` you can run.
 
 ### Linux & macOS
-After following the steps under [Beginning](#beginning), run the following commands from your terminal...  
+After following the steps under [Start Here](#start-here), run the following commands from your terminal...  
 ```
 cd /path/to/vcash
 cmake CMakeLists.txt
