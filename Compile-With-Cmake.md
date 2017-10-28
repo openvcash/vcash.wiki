@@ -1,7 +1,7 @@
 # Table of contents
 - [Preamble](#preamble--warning)
-- [Build Flags](#build-flags)
 - [Start Here](#start-here)
+- [Build Flags (optional)](#build-flags)
 - [Build Errors](#build-errors)
 
 ## Preamble & Warning
