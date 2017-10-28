@@ -1,4 +1,5 @@
-Always use the highest version available that conforms to these dependencies, as newer versions usually have security and performance benefits.
+Always use the highest version available that conforms to these dependencies, as newer versions usually have security and performance benefits.  
+**Note:** Berkeley DB is only necessary if you are building the daemon (or installing libcoin).
 
 |Dependency |Version                 |Name on Debian/Ubuntu    |Name on Arch |Name on Homebrew
 |:----------|:----------------------:|:-----------------------:|:-----------:|:---:
