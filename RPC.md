@@ -11,4 +11,4 @@ Cmake will install `vcashrpc` for you in the same location as `vcashd`, which is
 ## Usage
 Run `vcashrpc -help` to see some examples on usage.
 
-The accepted commands can be found in [the docs](https://docs.vcash.info/), or from their [git source.](https://github.com/openvcash/docs.vcash.info)
+The accepted commands can be found in [the docs](https://vcash.info/docs), or from their [git source.](https://github.com/openvcash/docs.vcash.info)
