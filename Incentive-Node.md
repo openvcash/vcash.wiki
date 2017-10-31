@@ -5,7 +5,7 @@
 - [How to setup your Incentive Node](#how-to-setup-your-incentive-node)
 - [Observations & RPC](#observations)
 
-Before starting, read [the docs about incentive nodes.](https://docs.vcash.info/technologies/node-incentives/)
+Before starting, read [the docs about incentive nodes.](https://vcash.info/docs?id=Technologies_Node-incentives)
 
 ## Minimum requirements
 
@@ -25,7 +25,7 @@ A quantity of 10000 XVC must be deposited to your wallet's default address in ON
 
 ## How to setup your Incentive Node
 
-1. Download the newest Vcash wallet/daemon from [github](https://github.com/openvcash/vcash/releases/latest) or [the vcash site](http://vcash.info/)
+1. Download the newest Vcash wallet/daemon from [github](https://github.com/openvcash/vcash/releases/latest) or [the vcash site](https://vcash.info/)
 
 2. Turn off your wallet/daemon (if running). Then open `config.dat` in your [Vcash data folder](Issues#path-to-vcash-data-files) with a text editor, and change `"proof-of-stake": "1"` to `"proof-of-stake": "0"`. This is necessary, because otherwise your single transaction will get broken up by staking (PoS).
 
