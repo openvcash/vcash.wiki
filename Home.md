@@ -1,3 +1,6 @@
-**Welcome to the Vcash wiki. Please choose your topic from the sidebar on the right.**
+**Welcome to the Vcash wiki. Please choose your topic from the sidebar on the
+right.**
 
-For more, read [the docs](https://vcash.info/docs)[<sup>src</sup>](https://github.com/openvcash/docs.vcash.info) and [the whitepapers.](https://github.com/openvcash/papers)
+For more, read
+[the docs](https://vcash.info/docs)[<sup>src</sup>](https://github.com/openvcash/docs.vcash.info)
+and [the whitepapers.](https://github.com/openvcash/papers)
