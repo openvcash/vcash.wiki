@@ -18,6 +18,7 @@ Make sure to use the `upgrade` branch of the repo.
 |                  Name                   | Fee |
 | :-------------------------------------: | :-: |
 | [Vchain Pool](https://pool.vchain.info) | 1%  |
+|  [Minecoins.io](https://minecoins.io/)  | 1%  |
 
 If any pools are missing, please contact a dev, either
 [on slack](https://slack.vcash.info/) or
