@@ -15,9 +15,9 @@ Make sure to use the `upgrade` branch of the repo.
 
 **List of public pools**
 
-|                                                                Name                                                                 | Fee |
-| :---------------------------------------------------------------------------------------------------------------------------------: | :-: |
-| [![Vchain Pool](https://img.shields.io/website-up-down-green-red/http/shields.io.svg?label=Vcash%20Pool)](https://pool.vchain.info) | 1%  |
+|                  Name                   | Fee |
+| :-------------------------------------: | :-: |
+| [Vchain Pool](https://pool.vchain.info) | 1%  |
 
 If any pools are missing, please contact a dev, either
 [on slack](https://slack.vcash.info/) or
