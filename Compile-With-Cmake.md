@@ -30,19 +30,27 @@ If you are sure you want to build with Berkeley DB v5, then use the build flag
 `WITH_INCOMPATIBLE_BDB=ON`, which sets the minimum Berkeley DB version to
 `5.0.0`, in your `cmake` command.
 
-Arch-based Linux can use the
-[![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)
+Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)  
+Note: It's not running the `cmake-test` branch, so it still builds with the old build script.
 
 ## Start Here
 
 1. Install [the dependencies](Dependencies)
+
    * To their default locations if you're on Windows.
    * Using your package manager if you're on Linux or macOS
-2. Download and extract the
-   [Source code](https://github.com/openvcash/vcash/releases/latest)
-   * `(zip)` for Windows
-   * `(tar.gz)` for Linux & macOS
-3. Run the build commands for your operating system...
+
+2. Install [git](https://git-scm.com/) if you don't already have it (required since Cmake isn't in `master`).
+3. Run the following commands (from your terminal/command prompt)...
+
+```
+git clone https://github.com/openvcash/vcash.git
+cd vcash
+git checkout cmake-test
+git submodule update --init --recursive
+```
+
+4. Run the build commands for your operating system...
    * [Windows](#windows)
    * [Linux & macOS](#linux--macos)
 
@@ -124,13 +132,9 @@ Example for Boost v1.64.0 on Win10:
 If CMake is not finding the correct version of OpenSSL, then you need to pass
 its paths with cmake flags.
 
-**Example for Arch Linux:** `cmake
--DOPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0
--DOPENSSL_SSL_LIBRARY=/usr/lib/libssl.so.1.0.0
--DOPENSSL_CRYPTO_LIBRARY=/usr/lib/libcrypto.so.1.0.0`
+**Example for Arch Linux:** `cmake -DOPENSSL_INCLUDE_DIR=/usr/include/openssl-1.0 -DOPENSSL_SSL_LIBRARY=/usr/lib/libssl.so.1.0.0 -DOPENSSL_CRYPTO_LIBRARY=/usr/lib/libcrypto.so.1.0.0`
 
-**Example for OSX:** `cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl
-CMakeLists.txt`
+**Example for OSX:** `cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl CMakeLists.txt`
 
 ### Other
 
