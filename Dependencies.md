@@ -5,8 +5,8 @@ libcoin).
 
 | Dependency  |         Version          |   Name on Debian/Ubuntu   | Name on Arch  | Name on Homebrew |
 | :---------- | :----------------------: | :-----------------------: | :-----------: | :--------------: |
-| Boost       |       min. `1.54`        |    `libboost-all-dev`     |    `boost`    |     `boost`      |
-| Berkeley DB |   min. `5.0` max `6.1`   | `libdb++-dev` `libdb-dev` |     `db`      |  `berkeley-db`   |
+| Boost       | min. `1.54` max `1.65.0` |    `libboost-all-dev`     |    `boost`    |     `boost`      |
+| Berkeley DB | min. `5.0` max `6.1.29`  | `libdb++-dev` `libdb-dev` |     `db`      |  `berkeley-db`   |
 | OpenSSL     | min. `1.0.1` max `1.0.2` |  `openssl` `libssl-dev`   | `openssl-1.0` |    `openssl`     |
 
 **Build tools for Linux & macOS:** `cmake`, `make`, and a C++ compiler such as
