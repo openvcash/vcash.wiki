@@ -13,7 +13,7 @@ this is purely experimental.
 
 There are currently two ways to build the source code:
 [CMake](https://cmake.org/) and [Boost.](http://www.boost.org/build/) CMake
-relies on the dependencies to be installed system-wide, while Boost requires you
+relies on the dependencies to be installed system-wide (although direct paths can be passed as args), while Boost requires you
 to build and compile dependencies into the
 [vcash/deps](https://github.com/openvcash/vcash/tree/master/deps) folder.
 
@@ -30,7 +30,7 @@ If you are sure you want to build with Berkeley DB v5, then use the build flag
 `WITH_INCOMPATIBLE_BDB=ON`, which sets the minimum Berkeley DB version to
 `5.0.0`, in your `cmake` command.
 
-Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)  
+Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)
 Note: It's not running the `cmake-test` branch, so it still builds with the old build script.
 
 ## Start Here
