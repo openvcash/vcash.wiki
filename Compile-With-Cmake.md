@@ -30,9 +30,6 @@ If you are sure you want to build with Berkeley DB v5, then use the build flag
 `WITH_INCOMPATIBLE_BDB=ON`, which sets the minimum Berkeley DB version to
 `5.0.0`, in your `cmake` command.
 
-Arch-based Linux can use the [![AUR PKGBUILD](https://img.shields.io/aur/version/vcash.svg)](https://aur.archlinux.org/packages/vcash/)
-Note: It's not running the `cmake-test` branch, so it still builds with the old build script.
-
 ## Start Here
 
 1. Install [the dependencies](Dependencies)
