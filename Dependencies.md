@@ -5,7 +5,7 @@ libcoin).
 
 | Dependency  |         Version          |   Name on Debian/Ubuntu   | Name on Arch  | Name on Homebrew |
 | :---------- | :----------------------: | :-----------------------: | :-----------: | :--------------: |
-| Boost       | min. `1.54` max `1.65.0` |    `libboost-all-dev`     |    `boost`    |     `boost`      |
+| Boost       | min. `1.54` max `1.65.1` |    `libboost-all-dev`     |    `boost`    |     `boost`      |
 | Berkeley DB | min. `5.0` max `6.1.29`  | `libdb++-dev` `libdb-dev` |     `db`      |  `berkeley-db`   |
 | OpenSSL     | min. `1.0.1` max `1.0.2` |  `openssl` `libssl-dev`   | `openssl-1.0` |    `openssl`     |
 
@@ -30,9 +30,7 @@ Remove `otn/` from your download link to avoid making an account.
 [Homebrew package manager](https://brew.sh/) - Make sure to follow the setup
 guide on their website.
 
-Homebrew downloads an incompatible Berkeley DB version, so use `brew install
-https://raw.githubusercontent.com/Homebrew/homebrew-core/1e62c645b2fc2d82042d9f7c364c6a246f2e11ed/Formula/berkeley-db.rb`
+Homebrew downloads an incompatible Berkeley DB version, so use `brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/1e62c645b2fc2d82042d9f7c364c6a246f2e11ed/Formula/berkeley-db.rb`
 to install version `6.1.26`.
 
-Also, make sure you don't accidentally upgrade it by running `brew pin
-berkeley-db`
+Also, make sure you don't accidentally upgrade it by running `brew pin berkeley-db`
