@@ -8,7 +8,8 @@ can be used to perform all the functions needed without a GUI.
 
 ## Dependencies & Installation
 
-Dependencies: `bash`, `curl`, and [jq](https://stedolan.github.io/jq/).\
+Dependencies: `bash`, `curl`, and [jq](https://stedolan.github.io/jq/).
+
 Cmake will install `vcashrpc` for you in the same location as `vcashd`, which is
 usually either `/usr/bin` or `/usr/local/bin`.
 
