@@ -15,15 +15,13 @@ Make sure to use the `upgrade` branch of the repo.
 
 **List of public pools**
 
-
-If any pools are missing, please contact a dev, either
-[on slack](https://slack.vcash.info/) or
-[the forums](https://forum.vcash.info/)!
 |                   Name                   | Fee |
 | :--------------------------------------: | :-: |
 |  [Vcash Pool](https://pool.vcash.info/)  | 1%  |
 | [Vchain Pool](https://pool.vchain.info/) | 1%  |
 |  [Minecoins.io](https://minecoins.io/)   | 1%  |
+
+If any pools are missing, please contact a dev [on Gitter.](https://gitter.im/openvcash/vcash?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
 ## Mining Software
 
