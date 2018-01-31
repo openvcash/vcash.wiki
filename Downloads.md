@@ -10,15 +10,15 @@ macOS and Linux can use the [rpc script](https://github.com/openvcash/vcash-bash
 
 # GUI's
 
-## [Vcash-Electron](https://github.com/openvcash/vcash/releases/latest)
+## [Vcash-Electron](https://github.com/openvcash/vcash-electron)
 
 This is a modern GUI for Vcash, and can also be used to manage multiple wallets via SSH.
 
 The Vcash daemon also comes pre-bundled with the Vcash-Electron binaries.
 
-[Downloads here](https://github.com/openvcash/vcash/releases/latest)
+[Downloads here](https://github.com/openvcash/vcash-electron/releases/latest)
 
-## [wxVcashGUI](https://github.com/openvcash/vcash/releases/latest)
+## [wxVcashGUI](https://github.com/openvcash/wxVcashGUI)
 
 The original GUI for Vcash.
 
