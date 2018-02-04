@@ -21,7 +21,7 @@ to build and compile dependencies into the
 backwards compatible with version v5.**
 
 If you build with v5 and have old wallet data that was built with v6, you will
-need to delete your [Vcash data folder](Issues#path-to-vcash-data-files), and
+need to delete your [Vcash data folder](Common-Issues#path-to-vcash-data-files), and
 recreate your wallet.\
 You can import your private keys or recover from your wallet seed, but if you do
 not have these then you will not be able to recover the wallet.

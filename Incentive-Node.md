@@ -42,7 +42,7 @@ other normal withdrawal.
    [the vcash site](https://vcash.info/)
 
 2. Turn off your wallet/daemon (if running). Then open `config.dat` in your
-   [Vcash data folder](Issues#path-to-vcash-data-files) with a text editor, and
+   [Vcash data folder](Common-Issues#path-to-vcash-data-files) with a text editor, and
    change `"proof-of-stake": "1"` to `"proof-of-stake": "0"`. This is necessary,
    because otherwise your single transaction will get broken up by staking
    (PoS).

@@ -23,3 +23,9 @@ This means the wallet is trying to stake your coins, but it can't because it's n
 If you want to let it stake your coins, known as "Proof of Stake", then unlock your wallet. It must be unlocked for PoS to work.
 
 If you don't want to stake coins, then close the wallet, change the line in your `config.dat` that says `"proof-of-stake": "1"` to `"proof-of-stake": "0"`.
+
+# Address not showing on explorer
+
+If the address you're trying to check has never had any coins sent to it, then it will not show up on the explorer.
+
+It should show up once any amount of coins is sent to it.
