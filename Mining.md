@@ -11,13 +11,11 @@ more consistent rewards, as apposed to mining alone.
 
 If you want to run your own pool, read [Running a Pool.](Running-A-Pool)
 
-**List of public pools**
+## List of public pools
 
-|                   Name                   | Fee |
-| :--------------------------------------: | :-: |
-|  [Vcash Pool](https://pool.vcash.info/)  | 1%  |
-| [Vchain Pool](https://pool.vchain.info/) | 1%  |
-|  [Minecoins.io](https://minecoins.io/)   | 1%  |
+|                 Name                  | Fee | Minimum Payout | Payment Interval |
+| :-----------------------------------: | :-: | :------------: | :--------------: |
+| [Minecoins.io](https://minecoins.io/) | 1%  |       ?        |        ?         |
 
 If any pools are missing, please contact a dev [on Gitter.](https://gitter.im/openvcash/vcash?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
@@ -41,3 +39,7 @@ Old/untested mining software, listed purely for informative purposes
 
 **For mining on FPGA, there is
 [some discussion here](https://forum.vcash.info/d/67-mining-with-ztex-cairnsmore-cm1-fpga)**
+
+# Solo-Mining
+
+Solo-miners must also run a local/private pool for solo-mining, so follow the same steps to setting up a pool, but don't make it public to others.
