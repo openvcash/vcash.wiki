@@ -9,9 +9,7 @@
 A mining pool is a collection of miners who pool their efforts in order to get
 more consistent rewards, as apposed to mining alone.
 
-If you wish to run your own pool, use
-[xCore's fork of NOMP.](https://github.com/xCoreDev/node-open-mining-portal/tree/upgrade)
-Make sure to use the `upgrade` branch of the repo.
+If you want to run your own pool, read [Running a Pool.](Running-A-Pool)
 
 **List of public pools**
 
