@@ -13,9 +13,9 @@ If you want to run your own pool, read [Running a Pool.](Running-A-Pool)
 
 ## List of public pools
 
-|                 Name                  | Fee | Minimum Payout | Payment Interval |
-| :-----------------------------------: | :-: | :------------: | :--------------: |
-| [Minecoins.io](https://minecoins.io/) | 1%  |       ?        |        ?         |
+|                  Name                  | Fee |                  Notes                   |
+| :------------------------------------: | :-: | :--------------------------------------: |
+| [Vcash Pool](https://pool.vcash.info/) | 1%  | Use the format `vcashAddress.workerName` |
 
 If any pools are missing, please contact a dev [on Gitter.](https://gitter.im/openvcash/vcash?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
