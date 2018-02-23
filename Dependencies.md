@@ -30,7 +30,13 @@ Remove `otn/` from your download link to avoid making an account.
 [Homebrew package manager](https://brew.sh/) - Make sure to follow the setup
 guide on their website.
 
-Homebrew downloads an incompatible Berkeley DB version, so use `brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/1e62c645b2fc2d82042d9f7c364c6a246f2e11ed/Formula/berkeley-db.rb`
-to install version `6.1.26`.
+Homebrew downloads an incompatible Berkeley DB and Boost version, so run the following
 
-Also, make sure you don't accidentally upgrade it by running `brew pin berkeley-db`
+```shell
+brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/1e62c645b2fc2d82042d9f7c364c6a246f2e11ed/Formula/berkeley-db.rb
+brew pin berkeley-db
+brew install https://raw.githubusercontent.com/Homebrew/homebrew-core/188bde41fe941f86a6937b6ab6a646a54431f2a3/Formula/boost.rb
+brew pin boost
+```
+
+This installs Berkeley DB v6.1.26, Boost v1.65.1, and makes sure you don't accidentally upgrade by pinning them.
